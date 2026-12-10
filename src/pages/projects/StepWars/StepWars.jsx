@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, CheckCircle2, Shield, Flame, Award, HardDrive, Zap, Info } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CheckCircle2, Shield, Flame, Award, HardDrive, Zap, Info, Globe, Github } from 'lucide-react';
 
 const project = {
   features: [
@@ -85,13 +85,32 @@ export default function StepWars() {
               fontSize: '1.15rem',
               color: 'var(--text-secondary)',
               fontWeight: 500,
-              marginBottom: '2rem',
+              marginBottom: '1.5rem',
               maxWidth: '650px',
               lineHeight: 1.55,
             }}
           >
             A real-time competitive walking application combining mobile step-sensor tracking with a 1v1 gamified battle engine.
           </p>
+
+          <div className="flex flex-wrap items-center gap-3 mb-8">
+            <a
+              href="https://backendstepwars.vercel.app/"
+              className="btn btn-primary"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Globe size={15} /> Live Backend <ArrowUpRight size={15} />
+            </a>
+            <a
+              href="https://github.com/Ash469/stepWars"
+              className="btn btn-secondary"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Github size={15} className="text-orange-400" /> GitHub Repo <ArrowUpRight size={15} />
+            </a>
+          </div>
 
           {/* Metrics Grid */}
           <div

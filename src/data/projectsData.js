@@ -9,7 +9,12 @@ export const projects = [
     shortDesc: 'Production event technology ecosystem for IIT Guwahati\'s annual technical festival.',
     metrics: [{ value: '81K+', label: 'Visitors' }, { value: '2.3M', label: 'Requests' }],
     tech: ['AWS EC2', 'Nginx', 'Docker', 'React', 'Node.js', 'Flutter'],
-    featured: true
+    featured: true,
+    links: [
+      { label: 'Live Site', url: 'https://techniche.org.in/' },
+      { label: 'App Store', url: 'https://apps.apple.com/in/app/techniche/id6751044164' },
+      { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.techniche.techniche_app' }
+    ]
   },
   {
     id: 'pims',
@@ -21,7 +26,11 @@ export const projects = [
     shortDesc: 'Smart leave management and student verification system with multi-stage approval workflow.',
     metrics: [{ value: '2K+', label: 'Downloads' }],
     tech: ['Flutter', 'Node.js', 'MongoDB', 'Firebase'],
-    featured: true
+    featured: true,
+    links: [
+      { label: 'App Store', url: 'https://apps.apple.com/in/app/ease-exit/id6749087386' },
+      { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.pims.pims_app' }
+    ]
   },
   {
     id: 'lotus-traders',
@@ -33,7 +42,10 @@ export const projects = [
     shortDesc: 'Construction machinery catalogue and B2B enquiry routing platform for a real client.',
     metrics: [{ value: '150+', label: 'Products' }],
     tech: ['Next.js', 'React', 'TypeScript', 'MongoDB'],
-    featured: true
+    featured: true,
+    links: [
+      { label: 'Live Site', url: 'https://www.lotustradersmachinery.com/' }
+    ]
   },
   {
     id: 'nss',
@@ -69,7 +81,11 @@ export const projects = [
     shortDesc: 'Flutter Multi-Role School Management System — 4 user roles, 7 modules.',
     metrics: [{ value: '4 Roles', label: 'Modules' }],
     tech: ['Flutter', 'Dart', 'Provider', 'Firebase Auth', 'Firestore'],
-    featured: false
+    featured: false,
+    links: [
+      { label: 'Backend', url: 'https://backendschool.vercel.app/' },
+      { label: 'GitHub', url: 'https://github.com/Ash469/school_management_app' }
+    ]
   },
   {
     id: 'application-management',
@@ -105,7 +121,11 @@ export const projects = [
     shortDesc: 'Original gamified step battle and reward platform with 1v1 challenges.',
     metrics: [{ value: '1v1', label: 'Battles' }],
     tech: ['Flutter', 'Dart', 'Cloudinary', 'Step Tracking', 'Gamification Engine'],
-    featured: false
+    featured: false,
+    links: [
+      { label: 'Backend', url: 'https://backendstepwars.vercel.app/' },
+      { label: 'GitHub', url: 'https://github.com/Ash469/stepWars' }
+    ]
   },
   {
     id: 'smart-return',

@@ -7,54 +7,60 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Warm dark backgrounds
+        // Midnight Obsidian + Editorial Cream Theme
         bg: {
-          DEFAULT: '#0C0A08',
-          surface: '#141210',
-          elevated: '#1E1A16',
-          card: '#181410',
+          DEFAULT: '#0A0D14',
+          surface: '#111520',
+          elevated: '#171C2A',
+          card: '#131722',
+          cream: '#F4EFEA',
+          creamCard: '#FFFFFF',
         },
         // Border system
         border: {
-          subtle: '#2A2420',
-          warm: '#3A3028',
-          accent: 'rgba(232, 98, 42, 0.3)',
+          subtle: '#1F2636',
+          warm: '#2B3347',
+          accent: 'rgba(249, 115, 22, 0.35)',
         },
-        // Orange accent system
+        // Burnt Tangerine / Orange accent system
         orange: {
-          50: '#FFF4EE',
-          100: '#FFE4D1',
-          200: '#FFC4A0',
-          300: '#FF9A6A',
-          400: '#F28C54',
-          500: '#E8622A',
-          600: '#D4501E',
-          700: '#B03D14',
-          800: '#8C2E0F',
-          900: '#6B200A',
+          50: '#FFF7ED',
+          100: '#FFEDD5',
+          200: '#FED7AA',
+          300: '#FDBA74',
+          400: '#FB923C',
+          500: '#F97316',
+          600: '#EA580C',
+          700: '#C2410C',
+          800: '#9A3412',
+          900: '#7C2D12',
         },
         // Gold accent
         gold: {
-          light: '#E8C878',
+          light: '#F3D08A',
           DEFAULT: '#D4A853',
           dark: '#B88A3A',
         },
         // Text system
         text: {
-          primary: '#F5F0E8',
-          secondary: '#9A8878',
-          muted: '#6B5A4E',
-          accent: '#E8622A',
+          primary: '#F4F4F6',
+          secondary: '#A3ACBF',
+          muted: '#6E7891',
+          accent: '#F97316',
+          ink: '#151821',
+          inkMuted: '#575E6E',
         },
         // Semantic
         success: '#4ADE80',
         warning: '#FCD34D',
       },
       fontFamily: {
-        display: ['Exo 2', 'sans-serif'],
-        heading: ['Exo 2', 'sans-serif'],
-        body: ['Nunito Sans', 'sans-serif'],
-        mono: ['Roboto Mono', 'monospace'],
+        serif: ['Playfair Display', 'Georgia', 'serif'],
+        display: ['Playfair Display', 'Georgia', 'serif'],
+        heading: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+        hand: ['Caveat', 'cursive'],
       },
       fontSize: {
         'display-xl': ['clamp(3rem, 5vw, 5rem)', { lineHeight: '1.0', letterSpacing: '-0.03em' }],

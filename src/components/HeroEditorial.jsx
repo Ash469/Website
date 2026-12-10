@@ -1,98 +1,196 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
-import heroImg from '../../hero.png';
-import image2Img from '../../image2.png';
+import { ArrowUpRight, Github, Code2, Users, Trophy, GraduationCap } from 'lucide-react';
+import iitgHeroImg from '../assets/iitg-hero.jpg';
+
+const heroStats = [
+  {
+    icon: Code2,
+    value: '11+',
+    label: 'Projects Built',
+  },
+  {
+    icon: Users,
+    value: '81K+',
+    label: 'Platform Visitors',
+  },
+  {
+    icon: Trophy,
+    value: '6+',
+    label: 'Leadership & Eng Roles',
+  },
+  {
+    icon: GraduationCap,
+    value: 'IITG',
+    label: 'B.Tech (2023–2027)',
+  },
+];
 
 export default function HeroEditorial() {
+  const scrollToSection = (id) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
-    <section className="relative min-h-[85vh] lg:min-h-[700px] overflow-hidden bg-gradient-to-b from-[#0F0D0C] via-[#080707] to-[#0C0A08] border-b border-neutral-900 flex flex-col justify-between pt-20 pb-10">
-
-      {/* ── Background Glow Effects ── */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[500px] h-[300px] sm:h-[500px] bg-orange-500/5 blur-[120px] rounded-full pointer-events-none" />
-
-      {/* ── Responsive Container Grid ── */}
-      <div className="container-site relative z-20 my-auto py-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
-
-          {/* Left Column: Heading & Titles */}
-          <div className="lg:col-span-6 flex flex-col items-center lg:items-start text-center lg:text-left z-20">
-            <h2 className="leading-[0.98] mb-6">
-              <div className="font-display text-4xl sm:text-5xl lg:text-[4.5rem] xl:text-[5.2rem] font-black uppercase tracking-tight text-neutral-100 drop-shadow-md">
-                SOFTWARE
-              </div>
-              <div className="font-serif italic text-4xl sm:text-5xl lg:text-[4.8rem] xl:text-[5.5rem] font-normal tracking-tight my-1 text-[#F28C54]">
-                & System
-              </div>
-              <div className="font-display text-4xl sm:text-5xl lg:text-[4.5rem] xl:text-[5.2rem] font-black uppercase tracking-tight text-neutral-100 drop-shadow-md">
-                ENGINEER
-              </div>
-              <div className="font-display text-xl sm:text-2xl lg:text-3xl xl:text-[2.2rem] font-black uppercase tracking-wider text-neutral-400 mt-4">
-                FROM IIT GUWAHATI
-              </div>
-            </h2>
-
-            <p className="font-heading text-sm sm:text-base lg:text-lg text-neutral-400 leading-relaxed mb-6 max-w-[420px] block lg:hidden">
-              Hi, I'm Ayush Shandilya – a software and system engineer passionate about architecting high-performance backends and robust infrastructure.
-            </p>
-
-            <Link
-              to="/projects"
-              className="inline-flex items-center gap-4 bg-neutral-200 text-[#0C0A08] pl-6 pr-2.5 py-2.5 rounded-full no-underline font-mono text-[0.8rem] sm:text-[0.85rem] font-bold tracking-wider hover:-translate-y-0.5 transition-transform duration-200 group lg:hidden"
-            >
-              See my works
-              <span className="flex items-center justify-center w-[28px] h-[28px] bg-orange-500 text-white rounded-full">
-                <ArrowRight size={14} />
-              </span>
-            </Link>
-          </div>
-
-          {/* Center Column: Portrait Card with AYUSH Text Overlayed */}
-          <div className="lg:col-span-3 flex flex-col items-center justify-center z-10 my-4 lg:my-0 relative">
-            <div className="w-[240px] sm:w-[300px] lg:w-[320px] xl:w-[340px] h-[320px] sm:h-[400px] lg:h-[440px] xl:h-[470px] rounded-[32px] overflow-hidden border border-white/15 shadow-[0_25px_60px_rgba(0,0,0,0.8)] relative group">
-              <img
-                src={heroImg}
-                alt="Ayush Shandilya"
-                className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                onError={(e) => {
-                  e.target.onerror = null;
-                  e.target.src = image2Img;
-                }}
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-
-              {/* AYUSH Text overlayed on top/bottom of portrait */}
-              <div className="absolute bottom-2 left-0 right-0 text-center pointer-events-none select-none z-20">
-                <h1
-                  style={{ fontFamily: "'Jujutsu Kaisen', sans-serif" }}
-                  className="text-white text-[4rem] sm:text-[5rem] lg:text-[5.5rem] tracking-wider leading-none uppercase drop-shadow-[0_10px_25px_rgba(0,0,0,0.9)] opacity-95"
-                >
-                  AYUSH
-                </h1>
-              </div>
-            </div>
-          </div>
-
-          {/* Right Column (Desktop): Paragraph & CTA */}
-          <div className="hidden lg:flex lg:col-span-3 flex-col items-start text-left z-20 pl-2">
-            <p className="font-heading text-lg text-neutral-400 leading-relaxed mb-8 max-w-[360px]">
-              Hi, I'm Ayush Shandilya – a software and system engineer passionate about architecting high-performance backends and robust infrastructure that scales gracefully under load.
-            </p>
-
-            <Link
-              to="/projects"
-              className="inline-flex items-center gap-4 bg-neutral-200 text-[#0C0A08] pl-7 pr-2.5 py-2.5 rounded-full no-underline font-mono text-[0.85rem] font-bold tracking-wider hover:-translate-y-0.5 transition-transform duration-200 group"
-            >
-              See my works
-              <span className="flex items-center justify-center w-[30px] h-[30px] bg-orange-500 text-white rounded-full">
-                <ArrowRight size={14} />
-              </span>
-            </Link>
-          </div>
-
-        </div>
+    <section
+      id="hero"
+      className="relative min-h-[92vh] lg:min-h-[760px] flex flex-col justify-end overflow-hidden bg-[#0A0D14] pt-28 pb-12 sm:pb-16"
+    >
+      {/* ── Atmospheric Campus Backdrop ── */}
+      <div className="absolute inset-0 z-0 pointer-events-none select-none">
+        <img
+          src={iitgHeroImg}
+          alt="IIT Guwahati Administrative Building at twilight"
+          className="w-full h-full object-cover object-[62%_68%] sm:object-[center_64%] opacity-85"
+        />
+        {/* Left-to-right readability scrim */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(90deg, #0A0D14 0%, rgba(10,13,20,0.92) 32%, rgba(10,13,20,0.52) 60%, rgba(10,13,20,0.22) 100%)',
+          }}
+        />
+        {/* Top navbar contrast scrim */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(180deg, rgba(10,13,20,0.8) 0%, rgba(10,13,20,0.22) 26%, rgba(10,13,20,0) 52%)',
+          }}
+        />
+        {/* Bottom transition scrim */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(0deg, #0A0D14 0%, rgba(10,13,20,0.72) 18%, rgba(10,13,20,0) 48%)',
+          }}
+        />
       </div>
 
+      {/* ── Subtle Orbital Orange Arc Accent ── */}
+      <svg
+        className="hidden md:block absolute left-[24%] lg:left-[28%] top-[8%] w-[520px] h-[520px] pointer-events-none z-10 opacity-50"
+        viewBox="0 0 520 520"
+        fill="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M 380 40 A 240 240 0 0 0 85 370"
+          stroke="url(#heroArcGrad)"
+          strokeWidth="1.2"
+          strokeLinecap="round"
+        />
+        <defs>
+          <linearGradient id="heroArcGrad" x1="380" y1="40" x2="85" y2="370" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#F97316" stopOpacity="0.65" />
+            <stop offset="65%" stopColor="#FB923C" stopOpacity="0.25" />
+            <stop offset="100%" stopColor="#F97316" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      {/* ── Handwritten Campus Callout ── */}
+      <div
+        className="hidden lg:flex flex-col items-center absolute right-[20%] xl:right-[24%] top-[44%] z-10 pointer-events-none select-none"
+        aria-hidden="true"
+      >
+        <span className="font-hand text-xl text-white/75 tracking-wide -rotate-6">
+          IIT Guwahati
+        </span>
+        <svg width="36" height="44" viewBox="0 0 36 44" fill="none" className="mt-0.5 text-white/60">
+          <path
+            d="M12 2 C 8 18, 16 28, 26 39"
+            stroke="currentColor"
+            strokeWidth="1.2"
+            strokeLinecap="round"
+          />
+          <path
+            d="M20 38 L27 40 L25 33"
+            stroke="currentColor"
+            strokeWidth="1.2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </div>
+
+      {/* ── Main Hero Content ── */}
+      <div className="container-site relative z-20 my-auto pt-8">
+        <div className="max-w-2xl">
+          {/* Monospace Kicker */}
+          <div className="font-mono text-xs sm:text-sm text-text-secondary tracking-wide mb-4 flex items-center gap-2">
+            <span className="text-orange-500 font-semibold">&gt;</span>
+            <span>hello, I&apos;m</span>
+          </div>
+
+          {/* Editorial Serif Headline */}
+          <h1 className="font-serif font-bold text-[3.15rem] sm:text-[4.25rem] lg:text-[5rem] leading-[0.98] tracking-[-0.025em] text-white mb-5 drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
+            Ayush
+            <br />
+            Ranjan{' '}
+          </h1>
+
+          {/* Subtitle */}
+          <p className="font-heading text-base sm:text-lg font-medium text-white/90 tracking-tight mb-4">
+            Software &amp; Systems Engineer <span className="text-orange-400 mx-1">·</span> Builder{' '}
+            <span className="text-orange-400 mx-1">·</span> IIT Guwahati
+          </p>
+
+          {/* Concise Bio */}
+          <p className="font-body text-sm sm:text-[0.98rem] text-text-secondary leading-relaxed max-w-[470px] mb-8">
+            I build scalable, user-centric products and real-time systems, blending full-stack
+            development, cloud infrastructure, and product thinking.
+          </p>
+
+          {/* Action CTAs */}
+          <div className="flex flex-wrap items-center gap-3.5 mb-12">
+            <button
+              type="button"
+              onClick={() => scrollToSection('selected-work')}
+              className="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-400 text-[#0A0D14] font-heading font-bold text-sm px-6 py-3 rounded-lg transition-all duration-200 hover:-translate-y-0.5 shadow-[0_8px_26px_rgba(249,115,22,0.3)] cursor-pointer"
+            >
+              View My Work
+              <ArrowUpRight size={16} strokeWidth={2.5} />
+            </button>
+
+            <a
+              href="https://github.com/Ash469"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 border border-white/20 bg-white/[0.06] backdrop-blur-md hover:border-orange-500/60 hover:bg-white/[0.1] text-white font-heading font-semibold text-sm px-5 py-3 rounded-lg transition-all duration-200 hover:-translate-y-0.5"
+            >
+              <Github size={16} />
+              GitHub
+            </a>
+          </div>
+
+          {/* Inline Metrics Strip */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-5 sm:gap-6 pt-6 border-t border-white/10 max-w-xl">
+            {heroStats.map((stat) => {
+              const Icon = stat.icon;
+              return (
+                <div key={stat.label} className="flex items-start gap-2.5">
+                  <div className="mt-0.5 p-1.5 rounded-md bg-orange-500/10 border border-orange-500/20 text-orange-400 shrink-0">
+                    <Icon size={15} />
+                  </div>
+                  <div>
+                    <div className="font-heading font-bold text-lg sm:text-xl text-white leading-tight">
+                      {stat.value}
+                    </div>
+                    <div className="font-body text-[11px] text-text-secondary leading-snug">
+                      {stat.label}
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </div>
     </section>
   );
 }

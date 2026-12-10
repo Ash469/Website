@@ -38,7 +38,6 @@ export default function ExperienceSection() {
   return (
     <section className="page-section" id="experience">
       <div className="section-title-head">
-        <span className="section-tag-label">// 02. CAREER HISTORY</span>
         <h2 className="section-main-title">Engineering Timeline</h2>
       </div>
 

@@ -14,7 +14,7 @@ export default function HeroOriginal() {
     <section className="bg-[#0C0A08] min-h-screen flex flex-col justify-center pt-28 pb-16 overflow-hidden relative">
       <div className="container-site max-w-[1400px] mx-auto w-full px-8">
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr] gap-12 items-center hero-grid">
-          
+
           {/* ── Left: Typography ── */}
           <div className="relative z-10">
             <div className="font-heading text-xl text-neutral-400 mb-6 font-medium">
@@ -36,8 +36,8 @@ export default function HeroOriginal() {
               Building robust products, platforms and infrastructure that handle real traffic, scale effectively, and deliver results.
             </p>
 
-            <Link 
-              to="/contact" 
+            <Link
+              to="/contact"
               className="inline-flex items-center gap-4 bg-neutral-200 text-[#0C0A08] pl-7 pr-2.5 py-2.5 rounded-full no-underline font-mono text-[0.85rem] font-bold tracking-wider hover:-translate-y-0.5 transition-transform duration-200"
             >
               CONTACT ME
@@ -52,7 +52,7 @@ export default function HeroOriginal() {
             <div className="w-[280px] h-[350px] sm:w-[450px] sm:h-[550px] bg-[#181410] border border-[#3A3028] rounded-b-[250px] overflow-hidden relative flex items-end justify-center shadow-[0_24px_60px_rgba(0,0,0,0.6)]">
               <img
                 src="/hero.png"
-                alt="Ayush Shandilya"
+                alt="Ayush Ranjan"
                 className="w-[120%] h-auto object-contain object-bottom translate-y-[5%]"
                 onError={(e) => {
                   e.target.onerror = null;

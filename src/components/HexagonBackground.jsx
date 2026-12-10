@@ -256,7 +256,7 @@ export function HexagonBackground() {
         height: '100%',
         minHeight: '380px',
         overflow: 'hidden',
-        background: '#000000'
+        background: '#0A0D14'
       }}
     >
       <style>{`
@@ -306,7 +306,7 @@ export function HexagonBackground() {
           left: 0;
           width: 100%;
           height: 100%;
-          background: #000000;
+          background: #0A0D14;
           opacity: 0.95;
           transition: background 1s, opacity 1s;
         }
@@ -318,7 +318,7 @@ export function HexagonBackground() {
           right: 4px;
           bottom: 4px;
           left: 4px;
-          background: #141414;
+          background: #111520;
           clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
           -webkit-clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
         }

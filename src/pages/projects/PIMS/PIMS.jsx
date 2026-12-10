@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, CheckCircle2, Shield, QrCode, Mail, Smartphone, Users, Lock } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CheckCircle2, Shield, QrCode, Mail, Smartphone, Users, Lock } from 'lucide-react';
 import easeExitPng from './easeExit.png';
 
 const project = {
@@ -92,13 +92,32 @@ export default function PIMS() {
               fontSize: '1.15rem',
               color: 'var(--text-secondary)',
               fontWeight: 500,
-              marginBottom: '2rem',
+              marginBottom: '1.5rem',
               maxWidth: '650px',
               lineHeight: 1.55,
             }}
           >
             Automated hostel leave management system deployed at Prasad Institute of Medical Sciences (Lucknow), replacing manual paper records with secure verification workflows.
           </p>
+
+          <div className="flex flex-wrap items-center gap-3 mb-8">
+            <a
+              href="https://apps.apple.com/in/app/ease-exit/id6749087386"
+              className="btn btn-primary"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Smartphone size={15} /> App Store <ArrowUpRight size={15} />
+            </a>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.pims.pims_app"
+              className="btn btn-secondary"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Smartphone size={15} className="text-orange-400" /> Play Store <ArrowUpRight size={15} />
+            </a>
+          </div>
 
           {/* Metrics Grid */}
           <div

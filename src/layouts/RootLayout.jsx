@@ -16,7 +16,7 @@ export default function RootLayout() {
     <SmoothScroll>
       <div style={{ background: 'var(--bg)', minHeight: '100vh' }}>
         <Navbar />
-        <main className="page-enter pb-40">
+        <main className="page-enter">
           <Outlet />
         </main>
         <Footer />

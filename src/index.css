@@ -4,14 +4,16 @@
 
 
 :root {
-  /* Background Layer */
-  --bg: #0C0A08;
-  --bg-surface: #141210;
-  --bg-elevated: #1E1A16;
-  --bg-card: #181410;
+  /* Background Layer — Midnight Obsidian */
+  --bg: #0A0D14;
+  --bg-surface: #111520;
+  --bg-elevated: #171C2A;
+  --bg-card: #131722;
+  --bg-cream: #F4EFEA;
+  --bg-cream-card: #FFFFFF;
 
   /* Borders */
-  --border: #2A2420;
+  --border: #1F2636;
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -20,52 +22,33 @@
   --space-6: 32px;
   --space-7: 48px;
   --space-8: 64px;
-  --border-warm: #3A3028;
-  --border-orange: rgba(232, 98, 42, 0.28);
+  --border-warm: #2B3347;
+  --border-orange: rgba(249, 115, 22, 0.36);
 
   /* Orange accent */
-  --orange: #E8622A;
-  --orange-light: #F28C54;
-  --orange-dim: rgba(232, 98, 42, 0.12);
+  --orange: #F97316;
+  --orange-light: #FB923C;
+  --orange-dim: rgba(249, 115, 22, 0.14);
 
   /* Gold accent */
   --gold: #D4A853;
   --gold-light: #E8C878;
 
   /* Text */
-  --text-primary: #F5F0E8;
-  --text-secondary: #9A8878;
-  --text-muted: #6B5A4E;
+  --text-primary: #F4F4F6;
+  --text-secondary: #A3ACBF;
+  --text-muted: #6E7891;
+  --text-ink: #151821;
+  --text-ink-muted: #575E6E;
 
   /* Status */
   --success: #4ADE80;
 
-  /* Fonts: Exo 2 (display+heading) • Nunito Sans (body) • Roboto Mono (mono) */
-  --font-display: 'Exo 2', sans-serif;
-  --font-heading: 'Exo 2', sans-serif;
-
-  /* --font-display: 'Jujutsu Kaisen', sans-serif; */
-  /* --font-heading: 'Jujutsu Kaisen', sans-serif; */
-
-  /* --font-display: 'Death Note', sans-serif; */
-  /* --font-heading: 'Death Note', sans-serif; */
-
-  --font-body: 'Nunito Sans', sans-serif;
-  --font-mono: 'Roboto Mono', monospace;
-}
-
-@font-face {
-  font-family: 'Death Note';
-  src: url('../death-note/death-note/Death Note.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Jujutsu Kaisen';
-  src: url('../jujutsu-kaisen/jujutsu-kaisen/Jujutsu Kaisen.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
+  /* Fonts: Playfair Display (editorial display) • Plus Jakarta Sans (UI heading) • Inter (body) • JetBrains Mono (mono) */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-heading: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 }
 
 
@@ -109,7 +92,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #3A3028;
+  background: #2B3347;
   border-radius: 4px;
 }
 
@@ -136,41 +119,43 @@ body {
   @apply w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
 }
 
-/* Fluid responsive typography */
-h1 {
-  font-family: 'Exo 2', sans-serif;
-  font-weight: 900;
-  color: var(--text-primary);
-  letter-spacing: -0.04em;
-  line-height: 0.98;
-  font-size: clamp(2.2rem, 6vw, 4.5rem);
-}
+/* Base heading & paragraph typography inside @layer base so Tailwind scale utilities apply cleanly */
+@layer base {
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.025em;
+    line-height: 1.04;
+    font-size: 3rem;
+  }
 
-h2 {
-  font-family: 'Exo 2', sans-serif;
-  font-weight: 800;
-  color: var(--text-primary);
-  letter-spacing: -0.03em;
-  line-height: 1.08;
-  font-size: clamp(1.6rem, 4vw, 3rem);
-}
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    font-size: 2.25rem;
+  }
 
-h3 {
-  font-family: 'Exo 2', sans-serif;
-  font-weight: 700;
-  color: var(--text-primary);
-  letter-spacing: -0.025em;
-  line-height: 1.2;
-  font-size: clamp(1.25rem, 2.5vw, 1.85rem);
-}
+  h3 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    font-size: 1.5rem;
+  }
 
-/* ── h4: Small heading — Exo 2 600 ── */
-h4 {
-  font-family: 'Exo 2', sans-serif;
-  font-weight: 600;
-  color: var(--text-primary);
-  letter-spacing: -0.015em;
-  line-height: 1.3;
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: -0.015em;
+    line-height: 1.3;
+    font-size: 1.125rem;
+  }
 }
 
 p {
@@ -198,7 +183,7 @@ a {
   align-items: center;
   gap: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -216,18 +201,18 @@ a {
 
 .section-title {
   font-family: var(--font-display);
-  font-size: clamp(1.9rem, 3.2vw, 2.8rem);
-  font-weight: 900;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 700;
   color: var(--text-primary);
-  letter-spacing: -0.035em;
-  line-height: 1.0;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
 }
 
 /* Premium hero display — for h1 use only */
 .heading-premium {
-  font-family: 'Death Note', sans-serif;
+  font-family: var(--font-display);
   font-weight: 900;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.04em;
   line-height: 1.2;
   filter: drop-shadow(0 0 40px rgba(232, 98, 42, 0.12));
 }
@@ -243,7 +228,7 @@ a {
 
 .section-subtitle {
   font-family: var(--font-body);
-  font-size: 1.025rem;
+  font-size: 1rem;
   color: var(--text-secondary);
   line-height: 1.68;
   margin-top: 0.8rem;
@@ -275,14 +260,15 @@ a {
 
 .btn-primary {
   background: var(--orange);
-  color: #fff;
-  box-shadow: 0 2px 12px rgba(232, 98, 42, 0.25);
+  color: #0A0D14;
+  font-weight: 700;
+  box-shadow: 0 4px 16px rgba(249, 115, 22, 0.25);
 }
 
 .btn-primary:hover {
   background: var(--orange-light);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(232, 98, 42, 0.35);
+  box-shadow: 0 8px 24px rgba(249, 115, 22, 0.35);
 }
 
 .btn-secondary {
@@ -309,7 +295,7 @@ a {
 }
 
 .btn-sm {
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   padding: 0.55rem 1.1rem;
   border-radius: 6px;
 }
@@ -319,8 +305,8 @@ a {
 ============================================================ */
 .card {
   background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
   overflow: hidden;
   transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -328,7 +314,7 @@ a {
 .card:hover {
   border-color: var(--border-orange);
   transform: translateY(-4px);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(232, 98, 42, 0.06);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.5), 0 0 24px rgba(249, 115, 22, 0.07);
 }
 
 /* ============================================================
@@ -341,17 +327,18 @@ a {
   font-size: 0.72rem;
   font-weight: 500;
   color: var(--text-secondary);
-  background: rgba(58, 48, 40, 0.5);
-  border: 1px solid var(--border);
-  padding: 0.28rem 0.65rem;
-  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
   letter-spacing: 0.02em;
-  transition: color 0.2s, border-color 0.2s;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
 }
 
 .tech-badge:hover {
   color: var(--orange-light);
   border-color: var(--border-orange);
+  background: rgba(249, 115, 22, 0.08);
 }
 
 /* ============================================================
@@ -359,7 +346,7 @@ a {
 ============================================================ */
 .metric-number {
   font-family: var(--font-display);
-  font-size: clamp(2.2rem, 3.5vw, 3.2rem);
+  font-size: 2.25rem;
   font-weight: 900;
   line-height: 1;
   /* Richer orange-to-gold diagonal sweep */
@@ -372,7 +359,7 @@ a {
 
 .metric-label {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -388,12 +375,12 @@ a {
   top: 0;
   left: 0;
   right: 0;
-  height: 68px;
+  height: 72px;
   z-index: 1000;
-  background: rgba(12, 10, 8, 0.88);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border-bottom: 1px solid var(--border);
+  background: rgba(10, 13, 20, 0.65);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   display: flex;
   align-items: center;
 }
@@ -410,7 +397,7 @@ a {
 
 .nav-brand {
   font-family: var(--font-display);
-  font-size: 1.1rem;
+  font-size: 1.125rem;
   font-weight: 800;
   color: var(--text-primary);
   letter-spacing: -0.02em;
@@ -499,7 +486,7 @@ a {
 
 .mobile-nav-link {
   font-family: var(--font-display);
-  font-size: 1.8rem;
+  font-size: 1.875rem;
   font-weight: 800;
   color: var(--text-secondary);
   text-decoration: none;
@@ -579,15 +566,73 @@ a {
 }
 
 /* ============================================================
+   CASE STUDY DETAIL PAGES
+============================================================ */
+.case-study-hero {
+  position: relative;
+  padding: 3.5rem 0 3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    radial-gradient(circle at 80% 15%, rgba(249, 115, 22, 0.08), transparent 45%),
+    linear-gradient(180deg, #0D111A 0%, #0A0D14 100%);
+}
+
+.case-study-hero h1 {
+  font-family: var(--font-display) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.025em !important;
+}
+
+.case-study-section {
+  padding: 3rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.case-study-section:last-child {
+  border-bottom: none;
+}
+
+.cs-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 0.65rem;
+}
+
+.cs-section-label::before {
+  content: '';
+  display: block;
+  width: 18px;
+  height: 1px;
+  background: var(--orange);
+}
+
+.cs-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+/* ============================================================
    ARCHITECTURE DIAGRAM
 ============================================================ */
 .arch-diagram {
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 1.75rem 2rem;
   font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   color: var(--text-secondary);
   line-height: 1.8;
   white-space: pre;
@@ -610,7 +655,7 @@ a {
   align-items: center;
   gap: 0.45rem;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -618,7 +663,7 @@ a {
   background: rgba(74, 222, 128, 0.08);
   border: 1px solid rgba(74, 222, 128, 0.2);
   padding: 0.3rem 0.75rem;
-  border-radius: 20px;
+  border-radius: 9999px;
 }
 
 .badge-live .live-dot {
@@ -646,7 +691,7 @@ a {
   align-items: center;
   gap: 0.45rem;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -654,7 +699,7 @@ a {
   background: rgba(212, 168, 83, 0.08);
   border: 1px solid rgba(212, 168, 83, 0.2);
   padding: 0.3rem 0.75rem;
-  border-radius: 20px;
+  border-radius: 9999px;
 }
 
 .badge-orange {
@@ -662,7 +707,7 @@ a {
   align-items: center;
   gap: 0.45rem;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -670,15 +715,15 @@ a {
   background: rgba(232, 98, 42, 0.08);
   border: 1px solid rgba(232, 98, 42, 0.2);
   padding: 0.3rem 0.75rem;
-  border-radius: 20px;
+  border-radius: 9999px;
 }
 
 /* ============================================================
    UTILITIES
 ============================================================ */
 .name-brand {
-  font-family: 'Death Note', sans-serif !important;
-  letter-spacing: 0.05em;
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
 }
 
 .domain-link {
@@ -861,7 +906,7 @@ a {
   }
 
   h1 {
-    font-size: clamp(2rem, 8vw, 3rem);
+    font-size: 2.25rem;
   }
 }
 
@@ -948,7 +993,7 @@ a {
   position: relative;
   background: var(--bg-card);
   border: 1px solid var(--border);
-  border-radius: 24px;
+  border-radius: 16px;
   overflow: hidden;
   transition: border-color 0.4s ease, box-shadow 0.4s ease;
 }
@@ -957,7 +1002,7 @@ a {
   content: '';
   position: absolute;
   inset: 0;
-  border-radius: 24px;
+  border-radius: 16px;
   padding: 1.5px;
   background: linear-gradient(135deg, rgba(232, 98, 42, 0.4), rgba(212, 168, 83, 0.1), transparent 60%);
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -975,6 +1020,26 @@ a {
 
 .glow-card:hover::after {
   opacity: 1;
+}
+
+/* Architectural Grid Surface & Reduced Motion Support */
+.bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* Scroll reveal opacity hook */

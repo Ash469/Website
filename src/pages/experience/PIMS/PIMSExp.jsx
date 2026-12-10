@@ -99,10 +99,10 @@ export default function PIMSExp() {
               PLAY STORE <Globe className="w-4 h-4" />
             </a>
             <a
-              href="https://apps.apple.com/in/app/ease-exit/id6447814631"
+              href="https://apps.apple.com/in/app/ease-exit/id6749087386"
               target="_blank"
               rel="noreferrer"
-              className="px-5 py-2.5 rounded-full bg-orange-500 hover:bg-orange-600 text-white font-mono text-xs font-bold tracking-wider inline-flex items-center gap-2 shadow-orange-glow transition-all hover:-translate-y-0.5"
+              className="px-5 py-2.5 rounded-lg bg-orange-500 hover:bg-orange-400 text-[#0A0D14] font-heading text-xs font-bold tracking-wide inline-flex items-center gap-2 transition-all hover:-translate-y-0.5"
             >
               APP STORE <Smartphone className="w-4 h-4" />
             </a>

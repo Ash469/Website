@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, CheckCircle2, Shield, Calendar, FileText, Smartphone, Users, Layers } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CheckCircle2, Shield, Calendar, FileText, Smartphone, Users, Layers, Globe, Github } from 'lucide-react';
 import schoolPng from './school.png';
 
 const project = {
@@ -108,13 +108,32 @@ export default function SchoolMgmt() {
               fontSize: '1.15rem',
               color: 'var(--text-secondary)',
               fontWeight: 500,
-              marginBottom: '2rem',
+              marginBottom: '1.5rem',
               maxWidth: '650px',
               lineHeight: 1.55,
             }}
           >
             A multi-role school management system centralizing classroom tasks, administrative data, schedules, and PDF report sharing into role-scoped Flutter dashboards.
           </p>
+
+          <div className="flex flex-wrap items-center gap-3 mb-8">
+            <a
+              href="https://backendschool.vercel.app/"
+              className="btn btn-primary"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Globe size={15} /> Live Backend <ArrowUpRight size={15} />
+            </a>
+            <a
+              href="https://github.com/Ash469/school_management_app"
+              className="btn btn-secondary"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Github size={15} className="text-orange-400" /> GitHub Repo <ArrowUpRight size={15} />
+            </a>
+          </div>
 
           {/* Metrics Grid */}
           <div

@@ -8,8 +8,7 @@ import ss2 from './ss2.png';
 import ss3 from './ss3.png';
 import architectureImg from './image.png';
 import videoDemo from './video.mp4';
-
-const contractPdf = '/src/pages/experience/LotusTraders/lotus_traders_agreement (1).pdf';
+// import contractPdf from './cerficate.pdf';
 
 export default function LotusTradersExp() {
   const metrics = [

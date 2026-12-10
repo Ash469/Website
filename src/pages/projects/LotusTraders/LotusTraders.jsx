@@ -91,13 +91,24 @@ export default function LotusTraders() {
               fontSize: '1.15rem',
               color: 'var(--text-secondary)',
               fontWeight: 500,
-              marginBottom: '2rem',
+              marginBottom: '1.5rem',
               maxWidth: '650px',
               lineHeight: 1.55,
             }}
           >
             A high-performance B2B catalog and lead generation platform built from scratch for a heavy construction machinery supplier in Guwahati, India.
           </p>
+
+          <div className="flex flex-wrap items-center gap-3 mb-8">
+            <a
+              href="https://www.lotustradersmachinery.com/"
+              className="btn btn-primary"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Globe size={15} /> Live Website <ArrowUpRight size={15} />
+            </a>
+          </div>
 
           {/* Metrics Grid */}
           <div

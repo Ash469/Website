@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowUpRight, CheckCircle2, Shield, Settings, Server, GitBranch, RefreshCw, Layers } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, CheckCircle2, Shield, Settings, Server, GitBranch, RefreshCw, Layers, Globe, Smartphone } from 'lucide-react';
 import techSvg from './tech.svg?raw';
 import technicheSvg from './techniche.svg?raw';
 
@@ -10,8 +10,8 @@ const project = {
     { title: 'Core Team, DevOps', period: 'Nov 2024 – Nov 2025', desc: 'Provisioned primary AWS EC2 instances, constructed CI/CD workflows, and deployed multiple core administrative dashboards.' }
   ],
   links: {
-    live: 'https://techniche.org.in',
-    playstore: 'https://play.google.com/store/apps/details?id=com.techniche.techniche_app&hl=en-US',
+    live: 'https://techniche.org.in/',
+    playstore: 'https://play.google.com/store/apps/details?id=com.techniche.techniche_app',
     appstore: 'https://apps.apple.com/in/app/techniche/id6751044164'
   },
   metrics: [
@@ -97,13 +97,25 @@ export default function Techniche() {
               fontSize: '1.15rem',
               color: 'var(--text-secondary)',
               fontWeight: 500,
-              marginBottom: '2rem',
+              marginBottom: '1.5rem',
               maxWidth: '650px',
               lineHeight: 1.55,
             }}
           >
             Production ecosystem and cloud infrastructure serving IIT Guwahati's annual technical festival, supporting public portals, admin tools, mobile apps, and check-in APIs.
           </p>
+
+          <div className="flex flex-wrap items-center gap-3 mb-8">
+            <a href={project.links.live} className="btn btn-primary" target="_blank" rel="noreferrer">
+              <Globe size={15} /> Live Website <ArrowUpRight size={15} />
+            </a>
+            <a href={project.links.appstore} className="btn btn-secondary" target="_blank" rel="noreferrer">
+              <Smartphone size={15} className="text-orange-400" /> App Store <ArrowUpRight size={15} />
+            </a>
+            <a href={project.links.playstore} className="btn btn-secondary" target="_blank" rel="noreferrer">
+              <Smartphone size={15} className="text-orange-400" /> Play Store <ArrowUpRight size={15} />
+            </a>
+          </div>
 
           {/* Core metrics */}
           <div
@@ -145,12 +157,15 @@ export default function Techniche() {
               The infrastructure had to deploy multiple apps (Main Website, CA Portal, GHM, Comedy Night register guides, and volunteer scan queues) on a limited set of resource-scoped AWS EC2 nodes, requiring robust container configuration and proxy rules.
             </p>
 
-            <div style={{ display: 'flex', gap: '1rem', marginTop: '2rem' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '2rem' }}>
               <a href={project.links.live} className="btn btn-primary" target="_blank" rel="noreferrer">
-                Live Website <ArrowUpRight size={15} />
+                <Globe size={15} /> Live Website <ArrowUpRight size={15} />
               </a>
-              <a href={project.links.github} className="btn btn-secondary" target="_blank" rel="noreferrer">
-                GitHub Repo <ArrowUpRight size={15} />
+              <a href={project.links.appstore} className="btn btn-secondary" target="_blank" rel="noreferrer">
+                <Smartphone size={15} /> App Store <ArrowUpRight size={15} />
+              </a>
+              <a href={project.links.playstore} className="btn btn-secondary" target="_blank" rel="noreferrer">
+                <Smartphone size={15} /> Play Store <ArrowUpRight size={15} />
               </a>
             </div>
           </div>

@@ -2,8 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Github, FileText, Sparkles, CheckCircle2, Smartphone, Database } from 'lucide-react';
 import logoImg from './logo.jpg';
-
-const assamAppPdf = '/src/pages/experience/AppMgmt/Assam_app_intern.pdf';
+import assamAppPdf from './Assam_app_intern.pdf?url';
 
 export default function AppMgmtExp() {
   const metrics = [

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
-import { Menu, X, FileText } from 'lucide-react';
+import { Menu, X, ArrowUpRight } from 'lucide-react';
 
 const navItems = [
   { to: '/', label: 'Home' },
@@ -21,7 +21,6 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // Close mobile menu on route change
   useEffect(() => {
     setMenuOpen(false);
   }, [location]);
@@ -29,20 +28,32 @@ export default function Navbar() {
   return (
     <>
       <header
-        className="app-navbar"
+        className="app-navbar transition-all duration-300"
         style={{
           background: scrolled
-            ? 'rgba(12, 10, 8, 0.95)'
-            : 'rgba(12, 10, 8, 0.75)',
-          transition: 'background 0.3s ease',
+            ? 'rgba(10, 13, 20, 0.92)'
+            : 'rgba(10, 13, 20, 0.45)',
+          borderBottomColor: scrolled
+            ? 'rgba(255, 255, 255, 0.08)'
+            : 'rgba(255, 255, 255, 0.04)',
         }}
       >
         <div className="navbar-inner">
-          {/* Brand */}
-          <Link to="/" className="nav-brand">
-            <span className="brand-dot" />
-            <span className="name-brand hide-mobile">AYUSH  SHANDILYA</span>
-            <span className="name-brand show-mobile">AYUSH</span>
+          {/* Editorial Monogram Brand */}
+          <Link
+            to="/"
+            className="flex items-center gap-1.5 group no-underline select-none"
+            aria-label="Ayush Ranjan Home"
+          >
+            <span className="font-serif text-2xl font-bold tracking-tight text-text-primary group-hover:text-white transition-colors">
+              AR
+            </span>
+            <span className="font-serif italic text-2xl font-semibold text-orange-500 -ml-0.5 group-hover:translate-x-0.5 transition-transform">
+              /
+            </span>
+            <span className="hidden xl:inline-block ml-2 font-mono text-[11px] uppercase tracking-[0.18em] text-text-muted group-hover:text-text-secondary transition-colors">
+              Ayush Ranjan
+            </span>
           </Link>
 
           {/* Desktop Nav */}
@@ -51,8 +62,9 @@ export default function Navbar() {
               <NavLink
                 key={to}
                 to={to}
+                end={to === '/'}
                 className={({ isActive }) =>
-                  `nav-link${isActive ? ' active' : ''}`
+                  `nav-link text-[0.875rem] font-heading tracking-wide${isActive ? ' active' : ''}`
                 }
               >
                 {label}
@@ -60,16 +72,16 @@ export default function Navbar() {
             ))}
           </nav>
 
-          {/* Desktop Resume CTA */}
-          <a
-            href="#"
-            className="nav-link hide-mobile resume-link"
-            target="_blank"
-            rel="noreferrer"
-            style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}
-          >
-            Resume <span>↗</span>
-          </a>
+          {/* Right CTA */}
+          <div className="hidden md:flex items-center gap-3">
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-white/15 bg-white/[0.04] hover:border-orange-500/60 hover:bg-orange-500/10 text-text-primary text-xs font-heading font-semibold tracking-wide transition-all duration-200"
+            >
+              Let&apos;s Connect
+              <ArrowUpRight size={14} className="text-orange-400" />
+            </Link>
+          </div>
 
           {/* Hamburger (Mobile Only) */}
           <button
@@ -89,6 +101,7 @@ export default function Navbar() {
           <NavLink
             key={to}
             to={to}
+            end={to === '/'}
             className={({ isActive }) =>
               `mobile-nav-link${isActive ? ' active' : ''}`
             }
@@ -96,16 +109,13 @@ export default function Navbar() {
             {label}
           </NavLink>
         ))}
-        <a
-          href="#"
-          className="btn btn-primary"
-          style={{ marginTop: '1.5rem', alignSelf: 'stretch', justifyContent: 'center', minHeight: '44px' }}
-          target="_blank"
-          rel="noreferrer"
+        <Link
+          to="/contact"
+          className="btn btn-primary mt-6 self-stretch justify-center min-h-[44px]"
         >
-          <FileText size={16} />
-          Resume
-        </a>
+          Let&apos;s Connect
+          <ArrowUpRight size={16} />
+        </Link>
       </div>
     </>
   );

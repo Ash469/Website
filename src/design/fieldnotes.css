@@ -1,0 +1,101 @@
+/* Quiet color palette with arcs and silhouettes instead of light effects. */
+:root {
+  --bg: #19272A;
+  --bg-surface: #223237;
+  --bg-elevated: #2A3B3E;
+  --bg-card: #223237;
+  --border: #405357;
+  --border-warm: #536569;
+  --border-orange: rgba(173, 205, 181, .35);
+  --orange: #ADCDB5;
+  --orange-light: #CEE2CD;
+  --orange-dim: rgba(173, 205, 181, .12);
+  --gold: #C29A7F;
+  --gold-light: #D8B9A2;
+  --text-primary: #F0EEE2;
+  --text-secondary: #C4CFC5;
+  --text-muted: #A7B9AC;
+  --success: #B7D2BB;
+}
+
+body { background-color: var(--bg); }
+::selection { background: rgba(173, 205, 181, .3); color: var(--text-primary); }
+.text-gradient-orange, .metric-number { background: none; -webkit-text-fill-color: var(--orange-light); filter: none; }
+.btn-primary { color: #19272A; box-shadow: none; }
+.btn-primary:hover { box-shadow: none; }
+.bg-orange-500.text-white, .hover\:bg-orange-600.text-white:hover { color: #19272A; }
+.nav-brand .brand-dot { box-shadow: none; }
+.app-navbar { background: rgba(25,39,42,.9); }
+.curve-divider-top .shape-fill { fill: var(--bg); }
+.curve-divider-bottom .shape-fill { fill: var(--bg-surface); }
+.curve-section-wrapper .curve-divider-top path:not(.shape-fill),
+.curve-section-wrapper .curve-divider-bottom path:not(.shape-fill) { stroke: var(--orange); }
+.portfolio-hero { background: var(--bg); }
+.portfolio-hero-kicker, .portfolio-scroll-cue, .portfolio-hero-image-caption, .selected-work-type, .selected-work-art-index { color: var(--orange-light); }
+.portfolio-hero-title em { color: var(--orange-light); }
+.portfolio-hero-description, .selected-work-heading > p, .selected-work-info > p, .selected-work-result > span, .selected-work-more { color: var(--text-secondary); }
+.portfolio-primary-link { background: var(--orange-light); color: var(--bg); }
+.portfolio-primary-link:hover { background: #F0E9CF; }
+.portfolio-hero-socials a { color: var(--text-secondary); }
+.portfolio-hero-stamp { background: var(--orange); color: var(--bg); }
+.portfolio-hero-image-wrap::after { background: rgba(25,39,42,.58); }
+.selected-work-art { background: #35504B; }
+.selected-work-art--pims { background: #414D4B; }
+.selected-work-art--lotus { background: #534F49; }
+.selected-work-art-arrow { background: var(--orange-light); color: var(--bg); }
+.selected-work-result strong { color: var(--orange-light); }
+
+/* Curves provide a recognisable shape language without another glow layer. */
+.portfolio-hero-visual::before {
+  content: '';
+  position: absolute;
+  inset: -24px -26px 25px 25px;
+  border: 1px solid var(--border-warm);
+  border-radius: 52% 52% 18px 18px;
+  transform: rotate(-6deg);
+  pointer-events: none;
+}
+.portfolio-hero-image-wrap { z-index: 1; box-shadow: none; }
+.portfolio-hero-stamp { z-index: 2; box-shadow: none; }
+.selected-work-card { box-shadow: none; }
+.selected-work-card:hover { box-shadow: none; }
+.project-card-wrapper .card { border-radius: 16px 72px 16px 16px; }
+.selected-work-art { border-radius: 0 140px 0 0; }
+.selected-work-art--pims { border-radius: 0 0 140px 0; }
+.selected-work-art--lotus { border-radius: 140px 0 0 0; }
+.selected-work-art::before {
+  content: '';
+  position: absolute;
+  width: 60%;
+  aspect-ratio: 1;
+  right: -18%;
+  top: -34%;
+  border: 1px solid rgba(240, 238, 226, .25);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.selected-work-art--pims::before { right: auto; left: -18%; top: auto; bottom: -34%; }
+.selected-work-art--lotus::before { right: auto; left: -18%; }
+.experience-sculpted-card { border-radius: 24px 100px 24px 24px; }
+.experience-sculpted-card:nth-child(even) { border-radius: 24px 24px 100px 24px; }
+.home-experience .glow-card:hover { box-shadow: none; }
+.about-portrait-arc {
+  position: absolute;
+  inset: -18px -20px 18px 20px;
+  border: 1px solid var(--orange);
+  border-radius: 180px 24px 180px 24px;
+  pointer-events: none;
+}
+.shadow-orange-glow, .hover\:shadow-card-hover:hover { box-shadow: none; }
+
+@media (max-width: 700px) {
+  .portfolio-hero-visual::before { inset: -15px -14px 16px 14px; }
+  .selected-work-art { border-radius: 0 85px 0 0; }
+  .selected-work-art--pims { border-radius: 0 0 85px 0; }
+  .selected-work-art--lotus { border-radius: 85px 0 0 0; }
+  .experience-sculpted-card, .experience-sculpted-card:nth-child(even) { border-radius: 24px 78px 24px 24px; }
+}
+
+@media (max-width: 420px) {
+  .portfolio-hero-title { font-size: clamp(2.35rem, 10vw, 2.75rem); }
+}
