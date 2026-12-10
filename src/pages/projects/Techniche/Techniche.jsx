@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, CheckCircle2, Shield, Settings, Server, GitBranch, RefreshCw, Layers, Globe, Smartphone } from 'lucide-react';
 import techSvg from './tech.svg?raw';
 import technicheSvg from './techniche.svg?raw';
+import technicheWebImg from '../../experience/Techniche/image.png';
 
 const project = {
   roles: [
@@ -72,73 +73,103 @@ export default function Techniche() {
             Back to Projects
           </Link>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
-            <span className="badge-live"><span className="live-dot" />Production / Active</span>
-            <span className="badge-orange">Infrastructure · Full-Stack · DevOps</span>
-          </div>
-
-          <h1
-            style={{
-              fontFamily: 'var(--font-display)',
-              fontSize: 'clamp(2.4rem, 5vw, 4rem)',
-              fontWeight: 900,
-              color: 'var(--text-primary)',
-              letterSpacing: '-0.03em',
-              lineHeight: 1.05,
-              marginBottom: '0.75rem',
-            }}
-          >
-            Techniche Platform
-          </h1>
-
-          <p
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.15rem',
-              color: 'var(--text-secondary)',
-              fontWeight: 500,
-              marginBottom: '1.5rem',
-              maxWidth: '650px',
-              lineHeight: 1.55,
-            }}
-          >
-            Production ecosystem and cloud infrastructure serving IIT Guwahati's annual technical festival, supporting public portals, admin tools, mobile apps, and check-in APIs.
-          </p>
-
-          <div className="flex flex-wrap items-center gap-3 mb-8">
-            <a href={project.links.live} className="btn btn-primary" target="_blank" rel="noreferrer">
-              <Globe size={15} /> Live Website <ArrowUpRight size={15} />
-            </a>
-            <a href={project.links.appstore} className="btn btn-secondary" target="_blank" rel="noreferrer">
-              <Smartphone size={15} className="text-orange-400" /> App Store <ArrowUpRight size={15} />
-            </a>
-            <a href={project.links.playstore} className="btn btn-secondary" target="_blank" rel="noreferrer">
-              <Smartphone size={15} className="text-orange-400" /> Play Store <ArrowUpRight size={15} />
-            </a>
-          </div>
-
-          {/* Core metrics */}
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))',
-              gap: '1px',
-              background: 'var(--border)',
-              borderRadius: '12px',
-              overflow: 'hidden',
-              maxWidth: '800px',
-            }}
-          >
-            {project.metrics.map(({ value, label, desc }) => (
-              <div
-                key={label}
-                style={{ background: 'var(--bg-card)', padding: '1.5rem' }}
-              >
-                <div className="metric-number" style={{ fontSize: '1.85rem', color: 'var(--orange-light)' }}>{value}</div>
-                <div className="metric-label" style={{ fontSize: '0.78rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-primary)', marginTop: '0.25rem' }}>{label}</div>
-                <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', marginTop: '0.25rem', lineHeight: 1.4 }}>{desc}</div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7">
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
+                <span className="badge-live"><span className="live-dot" />Production / Active</span>
+                <span className="badge-orange">Infrastructure · Full-Stack · DevOps</span>
               </div>
-            ))}
+
+              <h1
+                style={{
+                  fontFamily: 'var(--font-display)',
+                  fontSize: 'clamp(2.4rem, 5vw, 4rem)',
+                  fontWeight: 700,
+                  color: 'var(--text-primary)',
+                  letterSpacing: '-0.025em',
+                  lineHeight: 1.05,
+                  marginBottom: '0.75rem',
+                }}
+              >
+                Techniche Platform
+              </h1>
+
+              <p
+                style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontSize: '1.1rem',
+                  color: 'var(--text-secondary)',
+                  fontWeight: 500,
+                  marginBottom: '1.5rem',
+                  maxWidth: '620px',
+                  lineHeight: 1.55,
+                }}
+              >
+                Production ecosystem and cloud infrastructure serving IIT Guwahati's annual technical festival, supporting public portals, admin tools, mobile apps, and check-in APIs.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3 mb-8">
+                <a href={project.links.live} className="btn btn-primary" target="_blank" rel="noreferrer">
+                  <Globe size={15} /> Live Website <ArrowUpRight size={15} />
+                </a>
+                <a href={project.links.appstore} className="btn btn-secondary" target="_blank" rel="noreferrer">
+                  <Smartphone size={15} className="text-orange-400" /> App Store <ArrowUpRight size={15} />
+                </a>
+                <a href={project.links.playstore} className="btn btn-secondary" target="_blank" rel="noreferrer">
+                  <Smartphone size={15} className="text-orange-400" /> Play Store <ArrowUpRight size={15} />
+                </a>
+              </div>
+
+              {/* Core metrics */}
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
+                  gap: '1px',
+                  background: 'var(--border)',
+                  borderRadius: '12px',
+                  overflow: 'hidden',
+                }}
+              >
+                {project.metrics.map(({ value, label, desc }) => (
+                  <div
+                    key={label}
+                    style={{ background: 'var(--bg-card)', padding: '1.25rem' }}
+                  >
+                    <div className="metric-number" style={{ fontSize: '1.5rem', color: 'var(--orange-light)' }}>{value}</div>
+                    <div className="metric-label" style={{ fontSize: '0.72rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-primary)', marginTop: '0.25rem' }}>{label}</div>
+                    <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', marginTop: '0.2rem', lineHeight: 1.35 }}>{desc}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Right: Compact Live Preview */}
+            <div className="lg:col-span-5">
+              <a
+                href={project.links.live}
+                target="_blank"
+                rel="noreferrer"
+                className="group block rounded-2xl border border-white/15 bg-[#111520] overflow-hidden shadow-[0_24px_60px_rgba(0,0,0,0.55)] hover:border-orange-500/50 transition-all duration-300"
+              >
+                <div className="flex items-center justify-between px-3.5 py-2 border-b border-white/10 bg-white/[0.03]">
+                  <div className="flex items-center gap-1.5">
+                    <span className="w-2 h-2 rounded-full bg-white/25" />
+                    <span className="w-2 h-2 rounded-full bg-white/25" />
+                    <span className="w-2 h-2 rounded-full bg-white/25" />
+                    <span className="ml-2 font-mono text-[11px] text-text-muted group-hover:text-orange-400 transition-colors">
+                      techniche.org.in
+                    </span>
+                  </div>
+                  <ArrowUpRight size={13} className="text-text-muted group-hover:text-orange-400 transition-colors" />
+                </div>
+                <img
+                  src={technicheWebImg}
+                  alt="Techniche official website screenshot"
+                  className="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                />
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -194,6 +225,50 @@ export default function Techniche() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+
+        {/* LIVE WEBSITE & APP STORE GALLERY */}
+        <div className="case-study-section">
+          <div className="cs-section-label">Live Showcase</div>
+          <h2 className="cs-heading">Web Platform &amp; Mobile App Screens</h2>
+
+          <div className="rounded-2xl border border-white/10 bg-[#111520] overflow-hidden mb-8 shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
+            <div className="flex items-center gap-2 px-4 py-2.5 border-b border-white/10 bg-white/[0.03]">
+              <span className="w-2.5 h-2.5 rounded-full bg-white/20" />
+              <span className="w-2.5 h-2.5 rounded-full bg-white/20" />
+              <span className="w-2.5 h-2.5 rounded-full bg-white/20" />
+              <a
+                href={project.links.live}
+                target="_blank"
+                rel="noreferrer"
+                className="ml-2 font-mono text-xs text-text-secondary hover:text-orange-400 transition-colors"
+              >
+                techniche.org.in
+              </a>
+            </div>
+            <img src={technicheWebImg} alt="Techniche official website" className="w-full h-auto object-cover" />
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            {[
+              'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/b2/f8/4cb2f84f-7c9a-60f3-5b01-310058356f5f/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-24_at_13.54.56.png/300x650bb.webp',
+              'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/f7/02/e1f702b3-f50d-278a-44f3-88f7eb179bfe/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-24_at_13.55.28.png/300x650bb.webp',
+              'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/ff/69/ebff69d1-5b30-57ea-914a-52577e9534ee/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-24_at_13.55.49.png/300x650bb.webp',
+              'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/0d/aa/e30daacc-a964-3ff0-0efd-77203a0ecd10/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-24_at_13.55.33.png/300x650bb.webp',
+            ].map((url, idx) => (
+              <div
+                key={idx}
+                className="rounded-2xl border border-white/10 bg-[#111520] p-2 overflow-hidden hover:border-orange-500/40 transition-colors"
+              >
+                <img
+                  src={url}
+                  alt={`Techniche mobile app screen ${idx + 1}`}
+                  loading="lazy"
+                  className="w-full h-auto rounded-xl object-cover"
+                />
+              </div>
+            ))}
           </div>
         </div>
 

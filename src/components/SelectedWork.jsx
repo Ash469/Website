@@ -108,9 +108,7 @@ export default function SelectedWork() {
           <div className="lg:col-span-5">
             <span className="section-eyebrow">Featured Projects</span>
             <h2 className="font-serif font-bold text-4xl sm:text-5xl text-white tracking-[-0.025em] leading-[1.04]">
-              Selected
-              <br />
-              Work
+              Selected Work
             </h2>
           </div>
 

@@ -57,7 +57,10 @@ export const projects = [
     shortDesc: 'Official NSS website with a self-service work-hours lookup system for students.',
     metrics: [{ value: 'Real-time', label: 'Lookup' }],
     tech: ['React', 'Vite', 'Tailwind CSS', 'Google Sheets API', 'Google Apps Script'],
-    featured: false
+    featured: false,
+    links: [
+      { label: 'Live Site', url: 'https://www.iitg.ac.in/nss/' }
+    ]
   },
   {
     id: 'udgam',
@@ -90,14 +93,19 @@ export const projects = [
   {
     id: 'application-management',
     slug: 'application-management',
-    name: 'Application Management System',
-    tagline: 'Mobile · Workflow Automation',
-    categories: ['Mobile'],
-    status: 'Freelance',
-    shortDesc: 'Flutter / Firebase Application Workflow System — registration through approval.',
-    metrics: [{ value: 'Real-time', label: 'Tracking' }],
-    tech: ['Flutter', 'Dart', 'Firebase Auth', 'Firestore', 'FCM'],
-    featured: false
+    name: 'Jan Sambad Assam',
+    tagline: 'Civic Tech · Web & Mobile Grievance Portal',
+    categories: ['Web', 'Mobile'],
+    status: 'Production',
+    shortDesc: 'Public civic grievance redressal portal and Flutter app for all Assam districts with real-time tracking.',
+    metrics: [{ value: 'All Districts', label: 'Assam' }],
+    tech: ['React', 'Flutter', 'Firebase Auth', 'Firestore', 'FCM'],
+    featured: false,
+    links: [
+      { label: 'Live Site', url: 'https://assam-intern-web.vercel.app/' },
+      { label: 'Web GitHub', url: 'https://github.com/Ash469/AssamInternWeb' },
+      { label: 'App GitHub', url: 'https://github.com/Ash469/AssamApp' }
+    ]
   },
   {
     id: 'bulk-email-runner',
@@ -142,13 +150,17 @@ export const projects = [
   {
     id: 'groundwater-prediction',
     slug: 'groundwater-prediction',
-    name: 'Groundwater Prediction System',
-    tagline: 'ML · Data · Environmental Analytics',
+    name: 'HydroForecaster India',
+    tagline: 'ML · Data · Pan-India Groundwater Intelligence',
     categories: ['ML / Data'],
-    status: 'Ongoing',
-    shortDesc: 'Currently building: Pan-India groundwater, rainfall, and telemetry analytical prediction system.',
+    status: 'Production',
+    shortDesc: 'Pan-India groundwater, rainfall, and telemetry analytical prediction system deployed on Streamlit.',
     metrics: [{ value: 'Pan-India', label: 'Telemetry' }],
-    tech: ['Python', 'XGBoost', 'Pandas', 'Environmental Data', 'Telemetry APIs'],
-    featured: false
+    tech: ['Python', 'XGBoost', 'Pandas', 'Streamlit', 'Telemetry APIs'],
+    featured: false,
+    links: [
+      { label: 'Live App', url: 'https://hydroforecaster.streamlit.app/' },
+      { label: 'GitHub', url: 'https://github.com/Ash469/HydroForecaster-India' }
+    ]
   }
 ];

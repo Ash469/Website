@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, CheckCircle2, Shield, Flame, Award, HardDrive, Zap, Info, Globe, Github } from 'lucide-react';
+import stepWarsImg from './stepwars-live.jpg';
 
 const project = {
   features: [
@@ -60,84 +61,114 @@ export default function StepWars() {
             Back to Projects
           </Link>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
-            <span className="badge-live" style={{ color: 'var(--text-muted)', borderColor: 'var(--border)' }}>Archived · Original Implementation</span>
-            <span className="badge-orange">Mobile · Gamification · Real-Time</span>
-          </div>
-
-          <h1
-            style={{
-              fontFamily: 'var(--font-display)',
-              fontSize: 'clamp(2.4rem, 5vw, 4rem)',
-              fontWeight: 900,
-              color: 'var(--text-primary)',
-              letterSpacing: '-0.03em',
-              lineHeight: 1.05,
-              marginBottom: '0.75rem',
-            }}
-          >
-            Step Wars
-          </h1>
-
-          <p
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.15rem',
-              color: 'var(--text-secondary)',
-              fontWeight: 500,
-              marginBottom: '1.5rem',
-              maxWidth: '650px',
-              lineHeight: 1.55,
-            }}
-          >
-            A real-time competitive walking application combining mobile step-sensor tracking with a 1v1 gamified battle engine.
-          </p>
-
-          <div className="flex flex-wrap items-center gap-3 mb-8">
-            <a
-              href="https://backendstepwars.vercel.app/"
-              className="btn btn-primary"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Globe size={15} /> Live Backend <ArrowUpRight size={15} />
-            </a>
-            <a
-              href="https://github.com/Ash469/stepWars"
-              className="btn btn-secondary"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Github size={15} className="text-orange-400" /> GitHub Repo <ArrowUpRight size={15} />
-            </a>
-          </div>
-
-          {/* Metrics Grid */}
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))',
-              gap: '1px',
-              background: 'var(--border)',
-              borderRadius: '12px',
-              overflow: 'hidden',
-              maxWidth: '800px',
-            }}
-          >
-            {[
-              { value: '10 Mins', label: 'Battle Duration' },
-              { value: '300 Steps', label: 'Instant KO Trigger' },
-              { value: 'Cloudinary', label: 'Reward Delivery' },
-              { value: 'Archived', label: 'Project Status' }
-            ].map(({ value, label }) => (
-              <div
-                key={label}
-                style={{ background: 'var(--bg-card)', padding: '1.5rem' }}
-              >
-                <div className="metric-number" style={{ fontSize: '1.85rem', color: 'var(--orange-light)' }}>{value}</div>
-                <div className="metric-label" style={{ fontSize: '0.78rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-primary)', marginTop: '0.25rem' }}>{label}</div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7">
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
+                <span className="badge-live" style={{ color: 'var(--text-muted)', borderColor: 'var(--border)' }}>v1.2.0-beta · 1v1 Arena</span>
+                <span className="badge-orange">Mobile · Gamification · Real-Time</span>
               </div>
-            ))}
+
+              <h1
+                style={{
+                  fontFamily: 'var(--font-display)',
+                  fontSize: 'clamp(2.4rem, 5vw, 4rem)',
+                  fontWeight: 700,
+                  color: 'var(--text-primary)',
+                  letterSpacing: '-0.025em',
+                  lineHeight: 1.05,
+                  marginBottom: '0.75rem',
+                }}
+              >
+                Step Wars
+              </h1>
+
+              <p
+                style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontSize: '1.1rem',
+                  color: 'var(--text-secondary)',
+                  fontWeight: 500,
+                  marginBottom: '1.5rem',
+                  maxWidth: '620px',
+                  lineHeight: 1.55,
+                }}
+              >
+                A real-time competitive walking application combining mobile step-sensor tracking with a 1v1 gamified battle engine, Room IDs, and 300-step instant K.O. victories.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3 mb-8">
+                <a
+                  href="https://backendstepwars.vercel.app/"
+                  className="btn btn-primary"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <Globe size={15} /> Live Portal <ArrowUpRight size={15} />
+                </a>
+                <a
+                  href="https://github.com/Ash469/stepWars"
+                  className="btn btn-secondary"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <Github size={15} className="text-orange-400" /> GitHub Repo <ArrowUpRight size={15} />
+                </a>
+              </div>
+
+              {/* Metrics Grid */}
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
+                  gap: '1px',
+                  background: 'var(--border)',
+                  borderRadius: '12px',
+                  overflow: 'hidden',
+                }}
+              >
+                {[
+                  { value: '300 Steps', label: 'Instant KO Trigger' },
+                  { value: '60s', label: 'Match Timeout' },
+                  { value: '1.5x–3x', label: 'Score Multipliers' },
+                  { value: '1v1 Arena', label: 'Room ID Battles' }
+                ].map(({ value, label }) => (
+                  <div
+                    key={label}
+                    style={{ background: 'var(--bg-card)', padding: '1.25rem' }}
+                  >
+                    <div className="metric-number" style={{ fontSize: '1.5rem', color: 'var(--orange-light)' }}>{value}</div>
+                    <div className="metric-label" style={{ fontSize: '0.72rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-primary)', marginTop: '0.25rem' }}>{label}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Right: Compact Live Preview */}
+            <div className="lg:col-span-5">
+              <a
+                href="https://backendstepwars.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+                className="group block rounded-2xl border border-white/15 bg-[#111520] overflow-hidden shadow-[0_24px_60px_rgba(0,0,0,0.55)] hover:border-orange-500/50 transition-all duration-300"
+              >
+                <div className="flex items-center justify-between px-3.5 py-2 border-b border-white/10 bg-white/[0.03]">
+                  <div className="flex items-center gap-1.5">
+                    <span className="w-2 h-2 rounded-full bg-white/25" />
+                    <span className="w-2 h-2 rounded-full bg-white/25" />
+                    <span className="w-2 h-2 rounded-full bg-white/25" />
+                    <span className="ml-2 font-mono text-[11px] text-text-muted group-hover:text-orange-400 transition-colors">
+                      backendstepwars.vercel.app
+                    </span>
+                  </div>
+                  <ArrowUpRight size={13} className="text-text-muted group-hover:text-orange-400 transition-colors" />
+                </div>
+                <img
+                  src={stepWarsImg}
+                  alt="StepWars 1v1 Fitness Arena live portal screenshot"
+                  className="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                />
+              </a>
+            </div>
           </div>
         </div>
       </div>

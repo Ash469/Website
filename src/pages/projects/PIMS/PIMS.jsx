@@ -2,6 +2,10 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, CheckCircle2, Shield, QrCode, Mail, Smartphone, Users, Lock } from 'lucide-react';
 import easeExitPng from './easeExit.png';
+import studentImg from '../../experience/PIMS/student.jpg';
+import parentImg from '../../experience/PIMS/parent.jpg';
+import wardenImg from '../../experience/PIMS/warden.jpg';
+import guardImg from '../../experience/PIMS/guard.jpg';
 
 const project = {
   roles: [
@@ -67,84 +71,109 @@ export default function PIMS() {
             Back to Projects
           </Link>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
-            <span className="badge-live"><span className="live-dot" />Active Deployment</span>
-            <span className="badge-orange">Mobile · Workflow Automation · Backend</span>
-          </div>
-
-          <h1
-            style={{
-              fontFamily: 'var(--font-display)',
-              fontSize: 'clamp(2.4rem, 5vw, 4rem)',
-              fontWeight: 900,
-              color: 'var(--text-primary)',
-              letterSpacing: '-0.03em',
-              lineHeight: 1.05,
-              marginBottom: '0.75rem',
-            }}
-          >
-            PIMS / Ease Exit
-          </h1>
-
-          <p
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.15rem',
-              color: 'var(--text-secondary)',
-              fontWeight: 500,
-              marginBottom: '1.5rem',
-              maxWidth: '650px',
-              lineHeight: 1.55,
-            }}
-          >
-            Automated hostel leave management system deployed at Prasad Institute of Medical Sciences (Lucknow), replacing manual paper records with secure verification workflows.
-          </p>
-
-          <div className="flex flex-wrap items-center gap-3 mb-8">
-            <a
-              href="https://apps.apple.com/in/app/ease-exit/id6749087386"
-              className="btn btn-primary"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Smartphone size={15} /> App Store <ArrowUpRight size={15} />
-            </a>
-            <a
-              href="https://play.google.com/store/apps/details?id=com.pims.pims_app"
-              className="btn btn-secondary"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Smartphone size={15} className="text-orange-400" /> Play Store <ArrowUpRight size={15} />
-            </a>
-          </div>
-
-          {/* Metrics Grid */}
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))',
-              gap: '1px',
-              background: 'var(--border)',
-              borderRadius: '12px',
-              overflow: 'hidden',
-              maxWidth: '800px',
-            }}
-          >
-            {[
-              { value: '2,000+', label: 'Active Users / Installs' },
-              { value: '5 Stages', label: 'Approval Machine' },
-              { value: '4 Roles', label: 'Gated Personas' },
-              { value: '2 Channels', label: 'FCM + SMTP Alerts' }
-            ].map(({ value, label }) => (
-              <div
-                key={label}
-                style={{ background: 'var(--bg-card)', padding: '1.5rem' }}
-              >
-                <div className="metric-number" style={{ fontSize: '1.85rem', color: 'var(--orange-light)' }}>{value}</div>
-                <div className="metric-label" style={{ fontSize: '0.78rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-primary)', marginTop: '0.25rem' }}>{label}</div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7">
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
+                <span className="badge-live"><span className="live-dot" />Active Deployment</span>
+                <span className="badge-orange">Mobile · Workflow Automation · Backend</span>
               </div>
-            ))}
+
+              <h1
+                style={{
+                  fontFamily: 'var(--font-display)',
+                  fontSize: 'clamp(2.4rem, 5vw, 4rem)',
+                  fontWeight: 700,
+                  color: 'var(--text-primary)',
+                  letterSpacing: '-0.025em',
+                  lineHeight: 1.05,
+                  marginBottom: '0.75rem',
+                }}
+              >
+                PIMS / Ease Exit
+              </h1>
+
+              <p
+                style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontSize: '1.1rem',
+                  color: 'var(--text-secondary)',
+                  fontWeight: 500,
+                  marginBottom: '1.5rem',
+                  maxWidth: '620px',
+                  lineHeight: 1.55,
+                }}
+              >
+                Automated hostel leave management system deployed at Prasad Institute of Medical Sciences (Lucknow), replacing manual paper records with secure verification workflows.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3 mb-8">
+                <a
+                  href="https://apps.apple.com/in/app/ease-exit/id6749087386"
+                  className="btn btn-primary"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <Smartphone size={15} /> App Store <ArrowUpRight size={15} />
+                </a>
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.pims.pims_app"
+                  className="btn btn-secondary"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <Smartphone size={15} className="text-orange-400" /> Play Store <ArrowUpRight size={15} />
+                </a>
+              </div>
+
+              {/* Metrics Grid */}
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
+                  gap: '1px',
+                  background: 'var(--border)',
+                  borderRadius: '12px',
+                  overflow: 'hidden',
+                }}
+              >
+                {[
+                  { value: '2,000+', label: 'Active Users / Installs' },
+                  { value: '5 Stages', label: 'Approval Machine' },
+                  { value: '4 Roles', label: 'Gated Personas' },
+                  { value: '2 Channels', label: 'FCM + SMTP Alerts' }
+                ].map(({ value, label }) => (
+                  <div
+                    key={label}
+                    style={{ background: 'var(--bg-card)', padding: '1.25rem' }}
+                  >
+                    <div className="metric-number" style={{ fontSize: '1.5rem', color: 'var(--orange-light)' }}>{value}</div>
+                    <div className="metric-label" style={{ fontSize: '0.72rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-primary)', marginTop: '0.25rem' }}>{label}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Right: Compact Workflow Preview */}
+            <div className="lg:col-span-5">
+              <a
+                href="https://apps.apple.com/in/app/ease-exit/id6749087386"
+                target="_blank"
+                rel="noreferrer"
+                className="group block rounded-2xl border border-white/15 bg-[#111520] overflow-hidden shadow-[0_24px_60px_rgba(0,0,0,0.55)] hover:border-orange-500/50 transition-all duration-300"
+              >
+                <div className="flex items-center justify-between px-3.5 py-2 border-b border-white/10 bg-white/[0.03]">
+                  <span className="font-mono text-[11px] text-text-muted group-hover:text-orange-400 transition-colors">
+                    Ease Exit · 5-Stage Approval Flow
+                  </span>
+                  <ArrowUpRight size={13} className="text-text-muted group-hover:text-orange-400 transition-colors" />
+                </div>
+                <img
+                  src={easeExitPng}
+                  alt="PIMS Ease Exit 5-Stage Approval Flow"
+                  className="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                />
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -187,7 +216,31 @@ export default function PIMS() {
           <h2 className="cs-heading">The 5-Stage Approval Machine</h2>
           
           <div style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '12px', padding: '2rem', marginTop: '1.5rem', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-            <img src={easeExitPng} alt="The 5-Stage Approval Machine Diagram" style={{ width: '100%', maxWidth: '600px', height: 'auto', opacity: 0.85 }} />
+            <img src={easeExitPng} alt="The 5-Stage Approval Machine Diagram" style={{ width: '100%', maxWidth: '600px', height: 'auto', opacity: 0.9 }} />
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8">
+            {[
+              { src: studentImg, label: 'Student Interface' },
+              { src: parentImg, label: 'Parent Approval' },
+              { src: wardenImg, label: 'Warden Dashboard' },
+              { src: guardImg, label: 'Gate Guard Scan' },
+            ].map((item) => (
+              <div
+                key={item.label}
+                className="rounded-2xl border border-white/10 bg-[#111520] p-2.5 overflow-hidden hover:border-orange-500/40 transition-colors"
+              >
+                <img
+                  src={item.src}
+                  alt={item.label}
+                  loading="lazy"
+                  className="w-full h-52 object-cover object-top rounded-xl mb-2"
+                />
+                <div className="font-mono text-[11px] text-text-secondary text-center">
+                  {item.label}
+                </div>
+              </div>
+            ))}
           </div>
         </div>
 

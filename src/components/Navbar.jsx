@@ -75,10 +75,10 @@ export default function Navbar() {
           {/* Right CTA */}
           <div className="hidden md:flex items-center gap-3">
             <Link
-              to="/contact"
+              to="https://drive.google.com/file/d/1tjgxUFURSr810KxEh1UHk4qk797H-WDI/view?usp=drive_link"
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-white/15 bg-white/[0.04] hover:border-orange-500/60 hover:bg-orange-500/10 text-text-primary text-xs font-heading font-semibold tracking-wide transition-all duration-200"
             >
-              Let&apos;s Connect
+              Resume
               <ArrowUpRight size={14} className="text-orange-400" />
             </Link>
           </div>
@@ -110,10 +110,10 @@ export default function Navbar() {
           </NavLink>
         ))}
         <Link
-          to="/contact"
+          to="https://drive.google.com/file/d/1tjgxUFURSr810KxEh1UHk4qk797H-WDI/view?usp=drive_link"
           className="btn btn-primary mt-6 self-stretch justify-center min-h-[44px]"
         >
-          Let&apos;s Connect
+          Resume
           <ArrowUpRight size={16} />
         </Link>
       </div>

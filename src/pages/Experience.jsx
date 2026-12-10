@@ -64,22 +64,22 @@ export default function Experience() {
     },
     {
       id: 'application-management',
-      company: 'Application Management System',
-      role: 'App Developer Intern',
-      domain: 'Internship · Mobile & Workflow Automation',
-      period: 'Internship · Production',
+      company: 'Jan Sambad Assam',
+      role: 'Full-Stack & App Developer Intern',
+      domain: 'Internship · Civic Tech Web & Mobile',
+      period: 'Internship · Live Production',
       pdf: assamAppPdf,
       logo: appMgmtLogo,
       fallbackIcon: <Layers className="w-6 h-6 text-orange-400" />,
       path: '/experience/application-management',
       description:
-        'Built a multi-role Flutter & Firebase mobile system for end-to-end application submission, admin review, and real-time status tracking.',
+        'Built the Jan Sambad Assam civic grievance redressal web portal (35 Assam districts, 12 issue categories) and companion Flutter mobile app for citizen submission, district verification, and live tracking.',
       highlights: [
-        'Designed administrative verification gate to eliminate spam and unauthorized user access',
-        'Real-time Firestore sync listeners ensuring zero latency on application status updates',
-        'Role-based dashboard views tailored for applicants and verifying administrators',
+        'Launched Next.js + TypeScript public web portal for citizen grievance intake & application status tracking',
+        'Built companion Flutter mobile app with role-based Citizen & District Admin workflows',
+        'Integrated verification gates, real-time status updates, and push/SMS notification pipelines',
       ],
-      tech: ['Flutter', 'Dart', 'Firebase Auth', 'Firestore', 'FCM', 'Role-Based Access'],
+      tech: ['Next.js', 'TypeScript', 'Flutter', 'Dart', 'Prisma', 'Firebase', 'Redis'],
     },
   ];
 

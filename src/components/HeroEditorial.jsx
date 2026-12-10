@@ -129,9 +129,7 @@ export default function HeroEditorial() {
 
           {/* Editorial Serif Headline */}
           <h1 className="font-serif font-bold text-[3.15rem] sm:text-[4.25rem] lg:text-[5rem] leading-[0.98] tracking-[-0.025em] text-white mb-5 drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
-            Ayush
-            <br />
-            Ranjan{' '}
+            Ayush Ranjan{' '}
           </h1>
 
           {/* Subtitle */}

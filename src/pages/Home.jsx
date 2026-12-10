@@ -24,11 +24,11 @@ const internshipAndWork = [
   {
     id: 'app-mgmt',
     badge: 'Internship',
-    period: 'App Developer Intern',
-    title: 'Application Management System',
+    period: 'Full-Stack & App Developer Intern',
+    title: 'Jan Sambad Assam (Civic Grievance Portal)',
     summary:
-      'Built a multi-role Flutter & Firebase mobile workflow platform for end-to-end application registration, administrative verification, and real-time Firestore status tracking with FCM alerts.',
-    tags: ['Flutter', 'Dart', 'Firebase Auth', 'Firestore', 'FCM'],
+      'Built the public Next.js civic grievance portal (35 Assam districts, 12 categories) and companion Flutter mobile app with district-level verification, real-time tracking, and FCM alerts.',
+    tags: ['Next.js', 'TypeScript', 'Flutter', 'Firebase', 'Prisma'],
     logo: appMgmtLogo,
     path: '/experience/application-management',
     active: true,
